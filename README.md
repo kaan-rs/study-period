@@ -1,50 +1,64 @@
-# Study Period
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Welcome to study-period" width="100%">
+</picture>
 
-<img src="./assets/study.png" width="50" height="50" alt="Study Period" />
+<p>
+  <img src="assets/badge-rust.svg" alt="Rust" height="30">
+  <img src="assets/badge-rust-book.svg" alt="The Rust Book" height="30">
+  <img src="assets/badge-crafting-interpreters.svg" alt="Crafting Interpreters" height="30">
+  <img src="assets/badge-work-in-progress.svg" alt="Work in progress" height="30">
+</p>
 
-This is my personal workspace for studying programming and computer science. It collects the exercises, small tools, and experiments I build while reading books and working through their examples.
+This is my notebook for learning Rust and how programming languages work. When a book shows an example, I type it in, run it, break it, and keep what I learn here.
 
-For example, when a book introduces a text replacement tool, I implement it as I read, try it out, and keep the result here. Some projects follow a book closely; others are personal experiments alongside my studies.
+Nothing here is finished. You will find rough edges, half-done features, and many comments in Turkish. That is fine: this repository shows my progress, not a set of finished apps.
 
-These are learning projects at different stages of completion. They may contain unfinished features, rough edges, and notes from the learning process.
+## What's inside
 
-## Projects
+Everything lives in `rust-study/`, which is one Cargo workspace.
 
-| Directory | What I am working on |
+### `learn/`: The Rust Book, chapter by chapter
+
+20 small crates that follow *The Rust Programming Language*, from `basic-concepts` and `ownership` to `async-await` and `macros`. Many files have:
+
+- a short glossary at the top and plain-language notes above each topic,
+- a `deep_dive.rs` module with real-life examples, common compiler errors, exercises, and tests (11 chapters),
+- a `Learn more` list of sources at the end.
+
+`learn/advanced-concepts/` has 9 more crates for topics that go past the book: variance, drop check, `Send`/`Sync`, `Sized` and DSTs, higher-ranked trait bounds and GATs, `Deref` and method lookup, coherence, futures, and a tiny async runtime.
+
+### `project/`: bigger exercises
+
+| Directory | What it is |
 | --- | --- |
-| `lean-study` | A short Lean 4 course in simple English, with proofs and practice tasks. |
-| `cpp-study` | A short Turkish C++20 guide for C/Rust learners, with five runnable examples and CMake. |
-| `rust-study/programming-rust` | A command-line greatest common divisor calculator. |
-| `rust-study/actix-gcd` | A web-based greatest common divisor calculator using Actix Web. |
-| `rust-study/mandelbrot` | A Mandelbrot image renderer with parallel processing. |
-| `rust-study/quickreplace` | A command-line tool for replacing text using regular expressions. |
-| `rust-study/lox-rs` | A Lox interpreter built while following *Crafting Interpreters*. |
-| `rust-study/ahtapot-rs` | A personal CLI project for bulk image renaming, resizing, and format conversion. |
-| `rust-study/bird-lang` | Early experiments with building a programming language. |
+| `programming-rust` | A command-line greatest common divisor calculator. |
+| `actix-gcd` | The same calculator as a small web app with Actix Web. |
+| `mandelbrot` | A Mandelbrot image renderer that draws in parallel. |
+| `quickreplace` | A command-line tool that replaces text with regular expressions. |
+| `lox-rs` | A Lox interpreter, built while reading *Crafting Interpreters*. |
+| `ahtapot-rs` | My own CLI tool for renaming, resizing, and converting images in bulk. |
+| `bird-lang` | A placeholder for my own programming language. It has not started yet. |
 
-## Running an exercise
+## Try it
 
-Each Rust project is a separate Cargo package. Open its directory and run Cargo there; this repository does not have a shared Cargo workspace.
-
-For example:
+You need Rust and Cargo. Run everything from `rust-study/`:
 
 ```bash
-cd rust-study/programming-rust
-cargo run -- 14 28 42
+cd rust-study
+cargo run -p programming-rust -- 14 28 42
+cargo run -p ownership
+cargo test -p ownership
 ```
 
-To try the text replacement exercise from the repository root:
+Every crate's package name is the same as its directory name, except `ahtapot-rs`, whose package is `ahtapot`.
 
-```bash
-cd rust-study/quickreplace
-cargo run -- world Rust test.txt /tmp/quickreplace-output.txt
-```
+## Changes
 
-Rust and Cargo are required. Check each project's source or README for its arguments and any additional setup. Build output directories (`target/`) are excluded from version control.
+[CHANGELOG.md](CHANGELOG.md) lists what changed, newest first.
 
-## Reading context
+## Say hi
 
-- `lox-rs` follows *Crafting Interpreters*.
-- The GCD, Mandelbrot, and text replacement exercises are grouped under `rust-study` alongside my other Rust work.
+If you are learning too and want to talk, write to me:
 
-Book examples and my own experiments live together here. This repository records my progress rather than a set of finished applications.
+<a href="mailto:kaan@temrenlab.com"><img src="assets/badge-mail.svg" alt="kaan@temrenlab.com" height="30"></a>
