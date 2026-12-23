@@ -1,16 +1,17 @@
-  <h1>Ahtapot</h1>
-  <p>A CLI tool for bulk image renaming, resizing, and format conversion.</p>
+# Ahtapot
 
-  ![GitHub Stars](https://img.shields.io/github/stars/kaanboraoz/ahtapot?style=flat-square)
-  ![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-  ![Rust](https://img.shields.io/badge/rust-stable-orange?style=flat-square)
+A Rust exercise in batch image resizing and PNG output. Use a scratch directory and copies of your images. Workers can reuse output names.
 
----
+## Installation
+
+```sh
+cargo build --release
+```
 
 ## Usage
 
 ```bash
-aht --path ./images --name photo --width 800 --height 600 --output ./output
+cargo run --bin aht -- --path ./images --name photo --width 800 --height 600 --output ./output
 ```
 
 | Flag | Short | Description |
@@ -21,17 +22,6 @@ aht --path ./images --name photo --width 800 --height 600 --output ./output
 | `--height` | `-e` | Target height in pixels |
 | `--output` | `-o` | Output directory for processed images |
 
-## Installation
-
-```bash
-cargo build --release
-```
-
 ## License
 
 MIT
-
-## Note
-
-This is my first Rust project, built after a long break from programming.
-Contributions and feedback are welcome.
