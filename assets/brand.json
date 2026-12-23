@@ -1,0 +1,34 @@
+{
+  "name": "Study Period",
+  "subtitle": "A Rust learning notebook",
+  "ink": "#392416",
+  "primary": "#c46a08",
+  "bright": "#ffc353",
+  "badges": [
+    "Rust",
+    "Cargo",
+    "Notebook"
+  ],
+  "signal": [
+    6,
+    9,
+    13,
+    17,
+    21,
+    25,
+    29,
+    33,
+    37,
+    41,
+    6,
+    9,
+    13,
+    17,
+    21,
+    25,
+    29,
+    33,
+    37,
+    41
+  ]
+}

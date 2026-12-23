@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 32 32" role="img" aria-label="Study Period">
+<rect width="32" height="32" rx="7" fill="#392416"/>
+<g shape-rendering="crispEdges">
+<path fill="#ffc353" d="M5 4h3v2h4v2h8V6h4V4h3v16h-2v4h-3v3H10v-3H7v-4H5z"/>
+<path fill="#392416" d="M7 11h7v2h4v-2h7v8h-2v2h-6v-2h-2v2H9v-2H7zM12 23h2v2h-2zm6 0h2v2h-2z"/>
+<path fill="#fffbe8" d="M8 12h6v2h1v4h-1v1H8v-1H7v-5h1zm10 0h6v1h1v5h-1v1h-6v-1h-1v-4h1z"/>
+<path fill="#c46a08" d="M10 14h3v4h-3zm9 0h3v4h-3zM14 19h4v2h-1v1h-2v-1h-1z"/>
+</g></svg>
